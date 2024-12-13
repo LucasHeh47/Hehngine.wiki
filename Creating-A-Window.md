@@ -34,3 +34,25 @@ public class TestingGame extends Game {
 }
 
 ```
+
+## Rendering your first object
+
+Inside addRender() you can add a Render object for rendering
+
+A Render object holds an integer value for layer (Higher the value the further away from the camera)
+
+Rendering a blue rectangle at 100, 100 the size of 500, 500:
+
+```
+@Override
+public List<Render> addRender() {
+	List<Render> renders = new ArrayList<>();
+		
+	renders.add(new Render(1, g -> {
+		g.setColor(Color.blue);
+		g.fillRect(100, 100, 500, 500);
+	}));
+	
+	return renders;
+}
+```
