@@ -9,12 +9,12 @@ Coming soon
 
 _Some components require another component. (Ex. PhysicsComponent relies on TransformComponent to move its position based on the velocity)_
 
-## Adding a component
+# Adding a component
 
-# Create a component
+## Create a component
 
 `TransformComponent component = new TransformComponent(game);`
 
-# Assign component to entity
+## Assign component to entity
 
 `entityObject.addComponent(component);`
