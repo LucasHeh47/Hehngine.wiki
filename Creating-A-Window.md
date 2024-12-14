@@ -22,13 +22,13 @@ public class TestingGame extends Game {
 	}
 	
 	public void update(double deltaTime) {
-		
+		// Called each frame
 	}
 
 	@Override
 	public List<Render> addRender() {
 		List<Render> renders = new ArrayList<>();
-		return renders;
+		return renders; // Upon rendering, renders is sorted by layer and its Consumer<Graphics> is then rendered in order by layer
 	}
 	
 }
